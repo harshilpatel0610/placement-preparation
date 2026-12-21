@@ -19,7 +19,7 @@ Repository Structure
 
 Progress
 
-- Day 1: C++ Introduction, Variables, Input/Output and Operators.
-- Day 2: Conditional Statements and Logical Operators.
+- Day 1: C++ Introduction, Variables, Input/Output and Operators, Conditional Statements and Logical Operators.
+
 
 More updates coming soon!
